@@ -1,0 +1,7 @@
+/home/gamer/git/java/themovies/maven-archetype-quickstart/src/main/java/io/themovies/App.java
+/home/gamer/git/java/themovies/maven-archetype-quickstart/src/main/java/io/themovies/MovieApp.java
+/home/gamer/git/java/themovies/maven-archetype-quickstart/src/main/java/io/themovies/MovieController.java
+/home/gamer/git/java/themovies/maven-archetype-quickstart/src/main/java/io/themovies/model/Movie.java
+/home/gamer/git/java/themovies/maven-archetype-quickstart/src/main/java/io/themovies/persistence/MovieRepository.java
+/home/gamer/git/java/themovies/maven-archetype-quickstart/src/main/java/io/themovies/persistence/SqlMovieRepository.java
+/home/gamer/git/java/themovies/maven-archetype-quickstart/src/main/java/io/themovies/ui/MainWindow.java
